@@ -39,9 +39,8 @@ LuxeStore is a responsive e-commerce landing page designed to provide an excepti
 ![Desktop View](images/laptopL-1440px.png)
 
 ### Mobile View
-![Mobile View](images/mobileS-320px.png)(images/mobileM-375px.png)(images/mobileL-425px.png)(images/tablet-768px.png)
+![Mobile View](images/mobileS-320px.png)
 
 ### Hover Effects
 
 
-## 💻 Installation
